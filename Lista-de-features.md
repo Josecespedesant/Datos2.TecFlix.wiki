@@ -2,7 +2,7 @@
 
 * Es una aplicación de escritorio que consume un dataset de películas.
 * El dataset es provisto como un archivo csv.
-* La aplicación muestra todas las películas listadas en el dataset junt con información sobre estas.
+* La aplicación muestra todas las películas listadas en el dataset junto con información sobre estas.
 * La aplicación se conecta a IMDB y muestra el poster y el trailer.
 * TecFlix es escalable y para mantener una expriencia de usuario óptima y evitar sobre cargar la memoria del cliente, los resultados se paginan de forma que solo 3 páginas se mantengan en memoria (y en interfaz gŕafica) en cualquier momento: la página anterior, la página actual y la siguiente.
 * La aplicación tiene dos modos en que muestra el listado de películas: paginación tradicional y scroll infinito.
