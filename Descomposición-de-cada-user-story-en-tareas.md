@@ -16,13 +16,13 @@
 
 ## 4) Yo como usuario deseo poder escoger, a la hora de pasar de página, entre paginación tradicional y scroll infinito para que se adapte a mis necesidades en el momento.
 
-* Desarrollar el modo paginación tradicional mediante la enumeración de las páginas
-* Desarrollar el modo scroll infinito con los botones anterior y siguiente
+* Desarrollar el modo paginación tradicional mediante la enumeración de las páginas.
+* Desarrollar el modo scroll infinito con los botones anterior y siguiente.
 
 ## 5) Yo como usuario deseo poder hacer zoom en la interfaz gráfica para poder ver de la mejor manera cada tarjeta para cada película.
 
-* Asignar un botón de zoom en la interfaz
-* Desarrollar el zoom en la interfaz
+* Asignar un botón de zoom en la interfaz.
+* Desarrollar el zoom en la interfaz.
 
 ## 6) Yo como usuario deseo poder reescalar la ventana y que a su vez se cambie la cantidad de tarjetas que puedo ver por pantalla para poder ajustar la aplicación al tamaño de mi pantalla.
 
@@ -30,13 +30,13 @@
 
 ## 7) Yo como usuario quiero que a a la hora de hacer scroll infinito se monitoree el evento de scroll para poder moverme entre páginas de una manera más comoda.
 
-* Detectar el evento de scroll
-* Asignar un contador para ir cambiando de página
+* Detectar el evento de scroll.
+* Asignar un contador para ir cambiando de página.
 
 ## 8) Yo como usuario deseo que en el modo de paginación tradicional se muestre un paginador con números para poder moverme más facilmente entre las páginas.
 
-* Asignar los botones de los números para poder viajar entre páginas
+* Asignar los botones de los números para poder viajar entre páginas.
 
 ## 9) Yo como usuario quiero que la aplicación tenga un modo de no paginación en el que se cargue todo el dataset para poder navegar entre las páginas sin necesidad de cargar solo un grupo a la vez.
 
-* Ingresar todas las páginas en una lista enlazada
+* Ingresar todas las páginas en una lista enlazada.
